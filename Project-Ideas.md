@@ -1,0 +1,5 @@
+|Sl no.|Project Ideas|Function/Working|Components|Mechanisms/Principles|Link/Site|Team member roll no. and name|
+|------|-------------|----------------|----------|---------------------|---------|-----------------------------|
+|1     |Automatic writing or Drawing machine|Writes or draws according to the Instructions Programmed by the user|NEMA 17 STEPPER MOTOR 2Pcs, Arduino Uno R3, Expansion Board A4988 Driver, 2 PCs A4988 Stepper Motor Driver, Mg90S Metal Gear Servo|   |https://youtu.be/S8YVlR_1hlo  https://www.youtube.com/watch?v=Zotud_l_zuQ&t=0s| Varun Purohit ROLL NO. 236|
+|2     |Voice Control Robot Car|The Car travels on hearing the voice of the instructor|1- 4x 65mm Robot Wheel for BO Motors(yellow) 2- HC-05 Bluetooth Module 3- L293D Motor Driver Shield for Arduino 4- Arduino UNO 5- 2x Li-ion 18650 battery 3.7 volts 6- 4x 300 RPM BO Motor etc...|Voice control technology|https://youtu.be/dE9P0IdCl3M |Varun Purohit ROLL NO. 236|
+                                                                            

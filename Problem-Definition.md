@@ -12,9 +12,9 @@
 |8|What should be the size of the marble?|It should be of diameter 2cm|Constraint|
 |9|What should be the time taken by each marble to complete 1 cycle?|0.5 - 1min|Constraint|
 |10|How many dyes do you need?|As many as possibe|Objective|
-|11|What other features do you need in this model?|It should be automatic/manual|Function|
+|11|Model should be automatic or manual?|It can be either automatic or manual|Function|
 |12|What should be the main benefit of the model|It should be eye catching and satisfing for the people to watch|Function|
-|13|Anyy other specific requirements?|Music can be added and it should be creative|Function|
+|13|Any other specific requirements?|Music can be added and it should be creative|Function|
 
 
 # Identifying Client's Objectives
@@ -49,4 +49,4 @@ Design a model that should be based on gravitational force, made up of cardboard
 |2|It should be creative|
 |3|It should be Eye catching and satisfying for the people to watch|
 ### Problem Definition 1.3
-Design a model that should be based on gravitational force, made up of cardboard, and should be portable with as many as dyes possible. The budget of the model should be within Rs.3000, it should be completed within 3 months, its weight should be around 1 - 1.5kg, its volume should be 2 cubic feet, the size of the marble should be of diameter 2cm, and each marble should take around 0.5 - 1min to complete 1 cycle. It can be Automatic or Manual.It should be eye catching and creative,satisfying for the people to watch.
+Design a model that should be based on gravitational force, made up of cardboard, and should be portable with as many as dyes possible. The budget of the model should be within Rs.3000, it should be completed within 3 months, its weight should be around 1 - 1.5kg, its volume should be 2 cubic feet, the size of the marble should be of diameter 2cm, and each marble should take around 0.5 - 1min to complete 1 cycle. It can either be Automatic or Manual.It should be eye catching and creative,satisfying for the people to watch.

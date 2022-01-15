@@ -1,4 +1,4 @@
-# Questions & Answers
+# 2.1 Questions & Answers
 ## Table 1
 |SL.NO| Questions | Answers |Objective/Function/Constraint|
 |-----|-----------|---------|-----------------------------|
@@ -17,7 +17,7 @@
 |13|Any other specific requirements?|Music can be added and it should be creative|Function|
 
 
-# Identifying Client's Objectives
+# 2.2 Identifying Client's Objectives
 ## Table 2
 |SL.NO|Objectives|
 |-----|----------|
@@ -28,7 +28,7 @@
 ### Problem Definition 1.1
 Design a model that should be based on gravitational force, made up of cardboard, and should be portable with as many as dyes possible.
 
-# Identifying Client's Constraints
+# 2.3 Identifying Client's Constraints
 ## Table 3
 |SL.NO|Constraints|
 |-----|-----------|
@@ -41,7 +41,7 @@ Design a model that should be based on gravitational force, made up of cardboard
 ### Problem Definition 1.2
 Design a model that should be based on gravitational force, made up of cardboard, and should be portable with as many as dyes possible. The budget of the model should be within Rs.3000, it should be completed within 3 months, its weight should be around 1 - 1.5kg, its volume should be 2 cubic feet, the size of the marble should be of diameter 2cm, and each marble should take around 0.5 - 1min to complete 1 cycle.
 
-# Identifying Client's Functions
+# 2.4 Identifying Client's Functions
 ## Table 4
 |SL.NO|Functions|
 |-----|---------|

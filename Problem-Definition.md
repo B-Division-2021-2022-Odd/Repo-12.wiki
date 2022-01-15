@@ -47,6 +47,6 @@ Design a model that should be based on gravitational force, made up of cardboard
 |-----|---------|
 |1|Automatically operated|
 |2|Play music|
-|3||
+|3|Aesthetically attractive|
 ### Problem Definition 1.3
-Design a model that should be based on gravitational force, made up of cardboard, and should be portable with as many as dyes possible. The budget of the model should be within Rs.3000, it should be completed within 3 months, its weight should be around 1 - 1.5kg, its volume should be 2 cubic feet, the size of the marble should be of diameter 2cm, and each marble should take around 0.5 - 1min to complete 1 cycle. It can either be Automatic or Manual.It should be aesthetically attractive and satisfying for the user to watch.
+Design a model that should be based on gravitational force, made up of cardboard, and should be portable with as many as dyes possible. The budget of the model should be within Rs.3000, it should be completed within 3 months, its weight should be around 1 - 1.5kg, its volume should be 2 cubic feet, the size of the marble should be of diameter 2cm, and each marble should take around 0.5 - 1min to complete 1 cycle. It can either be Automatic or Manual.It should be able to play background music and also it should be aesthetically attractive and satisfying for the user to watch.

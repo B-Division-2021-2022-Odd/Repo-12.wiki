@@ -1,3 +1,3 @@
 #          Welcome To B Division Team 12 Wiki!
 
-### Model : MARBLE MACHINE
+### Interactive science model : MARBLE MACHINE
